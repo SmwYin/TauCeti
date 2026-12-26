@@ -290,8 +290,7 @@ theorem map_eq_prod_aroots_realWeilPolynomial (hP : IsWeilSymmetric q g P) (hq :
     (hs : ((realWeilPolynomial q g P).map (algebraMap ℤ K)).Splits) :
     P.map (algebraMap ℤ K) =
       (((realWeilPolynomial q g P).aroots K).map fun u ↦ X ^ 2 - C u * X + C (q : K)).prod := by
-  have hh : (realWeilPolynomial q g P).Monic :=
-    monic_realWeilPolynomial (hP.natDegree_eq ▸ hm.coeff_natDegree)
+  have hh : (realWeilPolynomial q g P).Monic := hP.monic_realWeilPolynomial hm
   rw [hP.map_algebraMap_eq_weilLift hq K,
     weilLift_eq_C_mul_prod_roots (hP.natDegree_map_realWeilPolynomial (by simp [hm])) hs,
     (hh.map _).leadingCoeff, C_1, one_mul, aroots_def]

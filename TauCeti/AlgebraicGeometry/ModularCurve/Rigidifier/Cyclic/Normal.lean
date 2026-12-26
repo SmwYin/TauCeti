@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.CyclicInvariantQuotient
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Cyclic.InvariantQuotient
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 public import TauCeti.AlgebraicGeometry.Quotient.Normal
 public import TauCeti.RingTheory.RegularLocalRing.Normal

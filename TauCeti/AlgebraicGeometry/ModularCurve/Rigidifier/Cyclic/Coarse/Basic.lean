@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.CyclicInvariantQuotient
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Cyclic.InvariantQuotient
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.InvariantDescent
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.CyclicLocalOrbits
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Cyclic.LocalOrbits
 
 /-!
 # The classifying map to the coarse cyclic-level curve

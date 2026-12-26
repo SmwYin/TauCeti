@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.EqualityLocus
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.CyclicOrbits
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Cyclic.Orbits
 import TauCeti.AlgebraicGeometry.ModularCurve.Comparison
 import TauCeti.AlgebraicGeometry.ResidueField
 

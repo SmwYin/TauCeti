@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.CyclicCoarse
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Cyclic.Coarse.Basic
 
 /-!
 # Geometric points of the coarse cyclic moduli scheme
